@@ -1,7 +1,18 @@
 ## Hi there 👋
 
-I am a Full Stack Software Engineer graduating in January 2026 with over 2 years of industry experience at **Jaguar Land Rover**. Proven track record in building business-critical applications using **Java (Spring Boot)**, **React**, and **GCP**.
+I am an **Application Engineer at SAP**, working on **SAP S/4HANA Public Cloud** applications in Finance Engineering, focusing on cash and liquidity management. My work involves **ABAP, the RESTful Application Programming Model (RAP), OData, SAPUI5, and SAP Fiori**.
 
-🏆 **Winner of 1st Place at the 2025 TDK** (Scientific Students' Associations Conference) for research in adaptive traffic optimization algorithms.
+Previously, I spent over 2 years at **Jaguar Land Rover**, developing business-critical enterprise applications using **Java (Spring Boot), React, SQL, and Google Cloud Platform (GCP)**.
 
-Skilled in translating complex data into user-friendly dashboards and scalable backend microservices.
+🏆 **1st Place Winner at the 2025 Scientific Students' Associations Conference (TDK)** for research on adaptive traffic optimization algorithms.
+
+I enjoy building scalable applications, designing reliable backend services, and developing solutions that combine strong engineering practices with real-world business needs.
+
+### 🛠️ Tech Stack
+
+- **SAP Development:** ABAP, RAP, OData, CDS Views, SAPUI5, SAP Fiori
+- **Backend:** Java, Spring Boot, Python, FastAPI, REST APIs
+- **Frontend:** React, JavaScript
+- **Databases:** MySQL, BigQuery, SQL
+- **Cloud & DevOps:** Google Cloud Platform, Cloud Run, Docker, GitLab CI/CD
+- **Testing:** Unit Testing, Cypress
